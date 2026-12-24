@@ -1,0 +1,7 @@
+build/
+build.local.sh
+*.apk
+*.idsig
+*.jks
+*.keystore
+*.pass

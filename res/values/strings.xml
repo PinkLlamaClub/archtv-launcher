@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">archtv</string>
+    <string name="service_label">archtv home intercept</string>
+    <string name="service_description">Redirects the Fire TV Home button to archtv while letting Fire OS Settings and the stock Home escape hatch through.</string>
+</resources>
